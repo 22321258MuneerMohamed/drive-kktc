@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drive KKTC | Kuzey Kıbrıs'ı Keşfedin</title>
+
+    <meta name="description"
+        content="Kaleler, plajlar, köyler, yerel lezzetler ve eşsiz manzaralarla dolu sürüş rotalarıyla Kuzey Kıbrıs'ı keşfedin.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+    <!-- =======================================
+            PRELOADER
+    ======================================== -->
+
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            <h2>Drive KKTC</h2>
+
+            <p>Bir sonraki rotanız yükleniyor...</p>
+
+        </div>
+
+    </div>
+
+   <!-- =======================================
+        SCROLL PROGRESS BAR
+======================================== -->
+
+<div id="progress-bar"></div>
+
+<!-- =======================================
+        HEADER
+======================================== -->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <i class="fa-solid fa-route"></i>
+
+            <span>Drive</span> KKTC
+
+        </a>
+
+        <ul class="nav-menu">
+
+            <li><a href="index.html" class="active">Ana Sayfa</a></li>
+
+            <li><a href="#routes">Rotalar</a></li>
+
+            <li><a href="#about">Hakkımızda</a></li>
+
+            <li><a href="#contact">İletişim</a></li>
+
+        </ul>
+
+        <div class="nav-actions">
+
+            <!-- Language Switcher -->
+
+            <div class="language-switcher">
+
+                <a href="../index.html" title="English">EN</a>
+
+                <span>|</span>
+
+                <a href="index.html" class="active" title="Türkçe">TR</a>
+
+            </div>
+
+            <!-- Dark Mode -->
+
+            <button id="darkModeBtn" title="Karanlık Mod">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <!-- Mobile Menu -->
+
+            <button id="menuBtn" title="Menü">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+   <!-- =======================================
+        MOBILE MENU
+======================================== -->
+
+<aside id="mobileMenu">
+
+    <a href="index.html">Ana Sayfa</a>
+
+    <a href="#routes">Rotalar</a>
+
+    <a href="#about">Hakkımızda</a>
+
+    <a href="#contact">İletişim</a>
+
+    <hr>
+
+    <a href="../index.html">
+        🇬🇧 English
+    </a>
+
+    <a href="index.html">
+        🇹🇷 Türkçe
+    </a>
+
+</aside>
+
+<!-- =======================================
+        HERO SECTION
+======================================== -->
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <img
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80"
+        alt="Kuzey Kıbrıs Sahili">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Kuzey Kıbrıs Yol Rehberi
+
+        </span>
+
+        <h1>
+
+            Kuzey Kıbrıs'ı
+
+            <span>Birbirinden Güzel Rotalarla Keşfedin.</span>
+
+        </h1>
+
+        <p>
+
+            Orta Çağ kalelerini, nefes kesen sahil yollarını, şirin köyleri,
+            dağ manzaralarını ve keşfedilmeyi bekleyen gizli noktaları özenle
+            hazırlanmış sürüş rotalarıyla keşfedin.
+
+        </p>
+
+        <p>
+
+            Her rota; pratik seyahat bilgileri, yerel öneriler ve mutlaka
+            görülmesi gereken duraklarla hazırlanmıştır. Kuzey Kıbrıs'ı
+            gerçek bir yerel gibi deneyimlemeniz için ihtiyacınız olan her şey
+            burada.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#routes" class="btn btn-primary">
+
+                Rotaları Keşfet
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+
+                Daha Fazla Bilgi
+
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div class="stat">
+
+                <h2>5</h2>
+
+                <p>Özenle Hazırlanmış Rota</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>25+</h2>
+
+                <p>Mutlaka Görülmesi Gereken Durak</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>100%</h2>
+
+                <p>Yerel Deneyim</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="#routes" class="scroll-down">
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </a>
+
+</section>
+
+<!-- =========================
+     PART 2 STARTS HERE
+     (Öne Çıkan Rotalar Bölümü)
+========================== -->
+
+<!-- =======================================
+        FEATURED ROUTES
+======================================= -->
+
+<section class="routes" id="routes">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Keşfet</span>
+
+            <h2>Öne Çıkan Sürüş Rotaları</h2>
+
+            <p>
+                Orta Çağ kalelerinden sahil yollarına, huzurlu köylerden
+                büyüleyici plajlara kadar Kuzey Kıbrıs'ın özenle seçilmiş
+                rotalarını keşfedin.
+            </p>
+
+        </div>
+
+        <div class="route-grid">
+
+            <!-- Route 1 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
+                        alt="Girne Limanı">
+
+                    <span class="category history">Tarih</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Girne Kalesi ve Tarihi Sahil Rotası</h3>
+
+                    <p>
+                        Girne Limanı'nı, Girne Kalesi'ni, Bellapais Manastırı'nı
+                        ve St. Hilarion Kalesi'ni keşfederken adanın en güzel
+                        sahil yollarından birinde keyifli bir sürüş deneyimi yaşayın.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Durak</li>
+
+                        <li><i class="fa-solid fa-road"></i> 32 km</li>
+
+                        <li><i class="fa-solid fa-clock"></i> Yarım Gün</li>
+
+                    </ul>
+
+                    <a href="routes/girne.html" class="card-btn">
+                        Rotayı Gör
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 2 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                        alt="Plaj">
+
+                    <span class="category beach">Plajlar</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Kuzey Kıbrıs Plaj Rotası</h3>
+
+                    <p>
+                        Escape Beach, Alagadi Kaplumbağa Plajı, Diana Beach ve
+                        Karpaz'daki ünlü Altınkum Plajı'nı keşfedin.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Durak</li>
+
+                        <li><i class="fa-solid fa-road"></i> 85 km</li>
+
+                        <li><i class="fa-solid fa-sun"></i> Tam Gün</li>
+
+                    </ul>
+
+                    <a href="routes/plajlar.html" class="card-btn">
+                        Rotayı Gör
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 3 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=80"
+                        alt="Lefkoşa">
+
+                    <span class="category culture">Kültür</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Lefkoşa Surlariçi Yürüyüş Rotası</h3>
+
+                    <p>
+                        Büyük Han, Selimiye Camii, Arasta Çarşısı,
+                        Venedik Surları ve Samanbahçe'yi keşfederek
+                        başkentin tarihi atmosferini yaşayın.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-person-walking"></i> Yürüyüş</li>
+
+                        <li><i class="fa-solid fa-camera"></i> Tarihi</li>
+
+                        <li><i class="fa-solid fa-clock"></i> 3–4 Saat</li>
+
+                    </ul>
+
+                    <a href="routes/lefkosa.html" class="card-btn">
+                        Rotayı Gör
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 4 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80"
+                        alt="Köy">
+
+                    <span class="category village">Köyler</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Geleneksel Köyler Rotası</h3>
+
+                    <p>
+                        Lefke, Soli Antik Kenti, Vuni Sarayı,
+                        Gemikonağı ve Yeşilırmak Köyü'nü keşfederek
+                        Kuzey Kıbrıs'ın otantik yaşamını deneyimleyin.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Durak</li>
+
+                        <li><i class="fa-solid fa-road"></i> 58 km</li>
+
+                        <li><i class="fa-solid fa-mountain"></i> Manzaralı</li>
+
+                    </ul>
+
+                    <a href="routes/koyler.html" class="card-btn">
+                        Rotayı Gör
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 5 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+                        alt="Karpaz">
+
+                    <span class="category scenic">Manzara</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Karpaz Manzara Rotası</h3>
+
+                    <p>
+                        Karpaz Gate Marina, Kantara Kalesi,
+                        Mehmetçik Seyir Noktası, Zafer Burnu ve
+                        Apostolos Andreas Manastırı'nı keşfedin.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Durak</li>
+
+                        <li><i class="fa-solid fa-road"></i> 140 km</li>
+
+                        <li><i class="fa-solid fa-camera"></i> Fotoğraf</li>
+
+                    </ul>
+
+                    <a href="routes/karpaz.html" class="card-btn">
+                        Rotayı Gör
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        ABOUT
+======================================= -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-text">
+
+                <span>Drive KKTC Hakkında</span>
+
+                <h2>
+                    Meraklı Gezginler İçin Tasarlandı
+                </h2>
+
+                <p>
+
+                    Drive KKTC, ziyaretçilerin ve yerel halkın Kuzey Kıbrıs'ı
+                    özenle hazırlanmış sürüş rotalarıyla keşfetmesine yardımcı
+                    olmak amacıyla oluşturulmuş dijital bir gezi platformudur.
+
+                </p>
+
+                <p>
+
+                    Her rota; önerilen duraklar, seyahat bilgileri, tahmini
+                    gezi süresi, yerel ipuçları ve en güzel manzara noktalarıyla
+                    yolculuğunuzu daha keyifli hale getirmek için hazırlanmıştır.
+
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        <div>
+
+                            <h4>Özenle Seçilmiş Rotalar</h4>
+
+                            <p>Kuzey Kıbrıs'ın en güzel sürüş deneyimleri.</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                        <div>
+
+                            <h4>Gizli Güzellikler</h4>
+
+                            <p>Turistik noktaların ötesindeki özel yerleri keşfedin.</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-camera-retro"></i>
+
+                        <div>
+
+                            <h4>Fotoğraf Noktaları</h4>
+
+                            <p>Adanın en etkileyici manzaralarını yakalayın.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-image">
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80"
+                    alt="Yol Gezisi">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        CONTACT
+======================================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <span>Bizimle Bağlantıda Kalın</span>
+
+            <h2>Yeni Rotalardan Haberdar Olun</h2>
+
+            <p>
+
+                Yeni sürüş rotaları, yerel gezi önerileri, mevsimsel tavsiyeler
+                ve Kuzey Kıbrıs'ın keşfedilmeyi bekleyen güzelliklerini ilk siz öğrenin.
+
+            </p>
+
+            <form class="newsletter">
+
+                <input
+                    type="text"
+                    placeholder="Adınız Soyadınız"
+                    required>
+
+                <input
+                    type="email"
+                    placeholder="E-posta Adresiniz"
+                    required>
+
+                <button type="submit">
+
+                    Abone Ol
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        PART 3
+        (Footer + Back to Top + Scripts)
+======================================= -->
+
+<!-- =======================================
+        FOOTER
+======================================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Brand -->
+
+            <div class="footer-column">
+
+                <h3>
+
+                    <i class="fa-solid fa-route"></i>
+
+                    Drive KKTC
+
+                </h3>
+
+                <p>
+
+                    Kuzey Kıbrıs'ı unutulmaz sürüş deneyimleriyle keşfedin.
+                    Dağ kalelerinden gizli koylara kadar her rota,
+                    adayı bir yerli gibi keşfetmeniz için özenle hazırlanmıştır.
+
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Routes -->
+
+            <div class="footer-column">
+
+                <h4>Rotalar</h4>
+
+                <ul>
+
+                    <li>
+                        <a href="routes/girne.html">
+                            Girne Tarih Rotası
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/plajlar.html">
+                            Kuzey Kıbrıs Plaj Rotası
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/lefkosa.html">
+                            Lefkoşa Surlariçi Rotası
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/koyler.html">
+                            Geleneksel Köyler Rotası
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/karpaz.html">
+                            Karpaz Manzara Rotası
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Explore -->
+
+            <div class="footer-column">
+
+                <h4>Keşfet</h4>
+
+                <ul>
+
+                    <li><a href="#about">Hakkımızda</a></li>
+
+                    <li><a href="#routes">Tüm Rotalar</a></li>
+
+                    <li><a href="#contact">Bülten</a></li>
+
+                    <li><a href="#">Seyahat İpuçları</a></li>
+
+                    <li><a href="#">Gizlilik Politikası</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Travel Info -->
+
+            <div class="footer-column">
+
+                <h4>Seyahat Bilgileri</h4>
+
+                <ul>
+
+                    <li>
+
+                        <i class="fa-solid fa-car"></i>
+
+                        En iyi otomobille keşfedilir
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        3–8 saatlik rotalar
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-camera"></i>
+
+                        Muhteşem fotoğraf noktaları
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        Google Haritalar bağlantıları
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Drive KKTC. Tüm Hakları Saklıdır.
+
+            </p>
+
+            <p>
+
+                Kuzey Kıbrıs'ın eşsiz güzelliklerini keşfetmeniz için tasarlanmıştır.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =======================================
+        BACK TO TOP BUTTON
+======================================= -->
+
+<button id="backToTop" title="Yukarı Çık">
+
+    <i class="fa-solid fa-chevron-up"></i>
+
+</button>
+
+<!-- =======================================
+        SEARCH MODAL
+======================================= -->
+
+<div id="searchModal" class="search-modal">
+
+    <div class="search-content">
+
+        <button class="close-search">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>Rota Ara</h2>
+
+        <input
+            type="text"
+            placeholder="Bir destinasyon arayın..."
+            id="searchInput">
+
+    </div>
+
+</div>
+
+<!-- =======================================
+        SCRIPTS
+======================================= -->
+
+<script src="../script.js"></script>
+
+</body>
+
+</html>

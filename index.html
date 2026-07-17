@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drive KKTC | Discover Northern Cyprus</title>
+
+    <meta name="description"
+        content="Discover Northern Cyprus through scenic driving routes featuring castles, beaches, villages, local food and unforgettable landscapes.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =======================================
+            PRELOADER
+    ======================================== -->
+
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            <h2>Drive KKTC</h2>
+
+            <p>Loading your next adventure...</p>
+
+        </div>
+
+    </div>
+
+    <!-- =======================================
+            SCROLL PROGRESS BAR
+    ======================================== -->
+
+    <div id="progress-bar"></div>
+
+    <!-- =======================================
+            HEADER
+    ======================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-route"></i>
+
+                <span>Drive</span> KKTC
+
+            </a>
+
+            <ul class="nav-menu">
+
+                <li><a href="index.html" class="active">Home</a></li>
+
+                <li><a href="#routes">Routes</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <!-- Language Switcher -->
+
+            <div class="language-switcher">
+    <a href="index.html" class="active">EN</a>
+    <a href="tr/index.html">TR</a>
+</div>
+                <button id="darkModeBtn" title="Dark Mode">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <button id="menuBtn">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- =======================================
+            MOBILE MENU
+    ======================================== -->
+
+    <aside id="mobileMenu">
+
+        <a href="index.html">Home</a>
+
+        <a href="#routes">Routes</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
+    </aside>
+
+    <!-- =======================================
+            HERO SECTION
+    ======================================== -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80"
+            alt="Northern Cyprus Coast">
+
+        <div class="hero-content">
+
+            <span class="hero-badge">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Northern Cyprus Road Guide
+
+            </span>
+
+            <h1>
+
+                Discover Northern Cyprus
+
+                <span>One Scenic Route at a Time.</span>
+
+            </h1>
+
+            <p>
+
+                Explore medieval castles, breathtaking coastlines,
+                charming villages, mountain roads and hidden local gems
+                through carefully designed driving experiences.
+
+                Every route is packed with practical travel information,
+                insider tips and unforgettable stops to help you experience
+                Northern Cyprus like a local.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#routes" class="btn btn-primary">
+
+                    Explore Routes
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <a href="#about" class="btn btn-outline">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div class="stat">
+
+                    <h2>5</h2>
+
+                    <p>Curated Routes</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>25+</h2>
+
+                    <p>Must-Visit Stops</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>100%</h2>
+
+                    <p>Local Experiences</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="#routes" class="scroll-down">
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </a>
+
+    </section>
+
+    <!-- =========================
+         PART 2 STARTS HERE
+         (Featured Routes Section)
+    ========================== -->
+
+<!-- =======================================
+        FEATURED ROUTES
+======================================= -->
+
+<section class="routes" id="routes">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Explore</span>
+
+            <h2>Featured Driving Routes</h2>
+
+            <p>
+                Discover hand-picked journeys across Northern Cyprus, from
+                medieval castles and coastal roads to peaceful villages and
+                stunning beaches.
+            </p>
+
+        </div>
+
+        <div class="route-grid">
+
+            <!-- Route 1 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src= images/girnede-nereye-gidilir-768x403.webp
+                        alt="Kyrenia Harbour">
+
+                    <span class="category history">History</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Kyrenia Castle & Coastal Heritage</h3>
+
+                    <p>
+                        Visit Kyrenia Harbour, the medieval castle, Bellapais
+                        Abbey and St. Hilarion while enjoying one of the most
+                        scenic coastal drives on the island.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Stops</li>
+
+                        <li><i class="fa-solid fa-road"></i> 32 km</li>
+
+                        <li><i class="fa-solid fa-clock"></i> Half Day</li>
+
+                    </ul>
+
+                    <a href="routes/kyrenia.html" class="card-btn">
+                        View Route
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 2 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                        alt="Beach">
+
+                    <span class="category beach">Beaches</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Northern Cyprus Beach Escape</h3>
+
+                    <p>
+                        Relax on crystal-clear beaches including Escape Beach,
+                        Alagadi Turtle Beach, Diana Beach and the famous Golden
+                        Beach in the Karpaz Peninsula.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Stops</li>
+
+                        <li><i class="fa-solid fa-road"></i> 85 km</li>
+
+                        <li><i class="fa-solid fa-sun"></i> Full Day</li>
+
+                    </ul>
+
+                    <a href="routes/beaches.html" class="card-btn">
+                        View Route
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 3 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src= images/89e4e055-fc12-42a7-acb4-a8f3eae43f8d.jpg
+                        alt="Old City">
+
+                    <span class="category culture">Culture</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Nicosia Old City Walking Route</h3>
+
+                    <p>
+                        Wander through Büyük Han, Selimiye Mosque, Arasta
+                        Bazaar, Venetian Walls and Samanbahçe while discovering
+                        the capital's rich history.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-person-walking"></i> Walking</li>
+
+                        <li><i class="fa-solid fa-camera"></i> Historic</li>
+
+                        <li><i class="fa-solid fa-clock"></i> 3–4 Hours</li>
+
+                    </ul>
+
+                    <a href="routes/nicosia.html" class="card-btn">
+                        View Route
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 4 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80"
+                        alt="Village">
+
+                    <span class="category village">Villages</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Traditional Villages Route</h3>
+
+                    <p>
+                        Experience authentic Northern Cyprus through Lefke,
+                        Soli Ancient City, Vouni Palace, Gemikonağı and
+                        Yeşilırmak Village.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Stops</li>
+
+                        <li><i class="fa-solid fa-road"></i> 58 km</li>
+
+                        <li><i class="fa-solid fa-mountain"></i> Scenic</li>
+
+                    </ul>
+
+                    <a href="routes/villages.html" class="card-btn">
+                        View Route
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Route 5 -->
+
+            <article class="route-card">
+
+                <div class="card-image">
+
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+                        alt="Coastal Drive">
+
+                    <span class="category scenic">Scenic</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Sunset Scenic Coastal Drive</h3>
+
+                    <p>
+                        Drive through Lapta, Çatalköy, Esentepe and beautiful
+                        coastal viewpoints while enjoying unforgettable sunsets
+                        over the Mediterranean.
+                    </p>
+
+                    <ul class="route-meta">
+
+                        <li><i class="fa-solid fa-location-dot"></i> 5 Stops</li>
+
+                        <li><i class="fa-solid fa-road"></i> 46 km</li>
+
+                        <li><i class="fa-solid fa-camera"></i> Photography</li>
+
+                    </ul>
+
+                    <a href="routes/scenic.html" class="card-btn">
+                        View Route
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        ABOUT
+======================================= -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-text">
+
+                <span>About Drive KKTC</span>
+
+                <h2>
+                    Designed for Curious Travellers
+                </h2>
+
+                <p>
+
+                    Drive KKTC is a digital travel platform dedicated to helping
+                    visitors and locals explore Northern Cyprus through carefully
+                    curated road trips.
+
+                </p>
+
+                <p>
+
+                    Every route includes recommended stops, practical travel
+                    information, estimated travel time, insider tips and scenic
+                    viewpoints to make every journey enjoyable.
+
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        <div>
+
+                            <h4>Curated Routes</h4>
+
+                            <p>Hand-picked journeys across Northern Cyprus.</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                        <div>
+
+                            <h4>Hidden Gems</h4>
+
+                            <p>Explore places beyond the usual tourist attractions.</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-camera-retro"></i>
+
+                        <div>
+
+                            <h4>Photo Stops</h4>
+
+                            <p>Discover the island's most beautiful viewpoints.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-image">
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80"
+                    alt="Road Trip">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        CONTACT
+======================================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <span>Stay Connected</span>
+
+            <h2>Get Future Route Updates</h2>
+
+            <p>
+
+                Subscribe to receive new driving routes, local travel tips,
+                seasonal recommendations and hidden gems across Northern Cyprus.
+
+            </p>
+
+            <form class="newsletter">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    placeholder="Email Address"
+                    required>
+
+                <button type="submit">
+
+                    Subscribe
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+        PART 3 STARTS HERE
+        (Footer + Back to Top + Scripts)
+======================================= -->
+
+<!-- =======================================
+        FOOTER
+======================================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Brand -->
+
+            <div class="footer-column">
+
+                <h3>
+                    <i class="fa-solid fa-route"></i>
+                    Drive KKTC
+                </h3>
+
+                <p>
+                    Discover Northern Cyprus through unforgettable driving
+                    experiences. From mountain castles to hidden beaches,
+                    every route is crafted to help you explore like a local.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Routes -->
+
+            <div class="footer-column">
+
+                <h4>Routes</h4>
+
+                <ul>
+
+                    <li>
+                        <a href="routes/kyrenia.html">
+                            Kyrenia Heritage
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/beaches.html">
+                            Beach Escape
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/nicosia.html">
+                            Nicosia Walking
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/villages.html">
+                            Village Route
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="routes/scenic.html">
+                            Scenic Coastal Drive
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Explore -->
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <ul>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#routes">All Routes</a></li>
+
+                    <li><a href="#contact">Newsletter</a></li>
+
+                    <li><a href="#">Travel Tips</a></li>
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Quick Info -->
+
+            <div class="footer-column">
+
+                <h4>Travel Info</h4>
+
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-car"></i>
+                        Best explored by car
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        Routes from 3–8 hours
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-camera"></i>
+                        Amazing photo locations
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        Google Maps included
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Drive KKTC. All Rights Reserved.
+            </p>
+
+            <p>
+                Designed for discovering the beauty of Northern Cyprus.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =======================================
+        BACK TO TOP BUTTON
+======================================= -->
+
+<button id="backToTop" title="Back to Top">
+
+    <i class="fa-solid fa-chevron-up"></i>
+
+</button>
+
+<!-- =======================================
+        SEARCH MODAL
+======================================= -->
+
+<div id="searchModal" class="search-modal">
+
+    <div class="search-content">
+
+        <button class="close-search">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>Search Routes</h2>
+
+        <input
+            type="text"
+            placeholder="Search destinations..."
+            id="searchInput">
+
+    </div>
+
+</div>
+
+<!-- =======================================
+        SCRIPTS
+======================================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
